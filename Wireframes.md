@@ -7,5 +7,4 @@
 
 # Blog Page
 (there will be no adspace)
-![blogpage](https://github.com/user-attachments/assets/5046ee5f-29d0-4f67-ae76-1978523adb3c)
-
+![blogpage](https://github.com/user-attachments/assets/20fb1d3e-60c5-4064-baec-525d33da8295)
