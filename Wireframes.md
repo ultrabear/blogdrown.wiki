@@ -6,5 +6,13 @@
 
 
 # Blog Page
-(there will be no adspace)
 ![blogpage](https://github.com/user-attachments/assets/20fb1d3e-60c5-4064-baec-525d33da8295)
+
+
+# Blog Upload Page
+
+![uploadblog](https://github.com/user-attachments/assets/b096e330-5220-4f54-b297-af2994ffd512)
+
+
+## Colors
+![colors](https://github.com/user-attachments/assets/362de022-21dc-47a1-9027-b0c75135b4ed)
