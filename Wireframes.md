@@ -8,6 +8,9 @@
 # Blog Page
 ![blogpage](https://github.com/user-attachments/assets/20fb1d3e-60c5-4064-baec-525d33da8295)
 
+## Comments
+![comments](https://github.com/user-attachments/assets/6a58b82e-dd0c-40f2-bc05-b38421d70c5f)
+
 
 # Blog Upload Page
 
